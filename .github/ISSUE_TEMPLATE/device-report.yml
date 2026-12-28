@@ -1,0 +1,48 @@
+name: 设备实测反馈
+description: 分享你的 Mac 和笔的组合。完全没收到信号也欢迎反馈。
+title: "[实测] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮忙测试！这里的内容会公开，请勿填写设备序列号、账号、个人路径或私人截图。
+        想做对照时，可以先选标准阈值，只用笔尖在内置触控板上画线和圈 12 秒。
+  - type: input
+    id: mac
+    attributes:
+      label: Mac 型号、芯片与 macOS 版本
+      placeholder: 例如 MacBook Air M5，Mac17,3，macOS 27.2.1
+    validations:
+      required: true
+  - type: input
+    id: stylus
+    attributes:
+      label: 触控板、笔和笔尖
+      placeholder: 例如 内置触控板，Apple Pencil Pro，原装笔尖
+    validations:
+      required: true
+  - type: dropdown
+    id: contact
+    attributes:
+      label: 测试时谁碰到了触控板？
+      options:
+        - 只用笔尖
+        - 笔尖和手指或手掌
+        - 只用手指
+        - 不确定或其他情况
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 当时怎么操作？期待看到什么，实际发生了什么？
+      description: 请尽量写上点墨版本、所选工具、阈值、是否框选及断流重连开关。能复现几次？
+      placeholder: 例如 开标准阈值，手掌悬空，单点画圈能落点，连续画横线时在中间断成两截。
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: 可选的检测摘要
+      description: 首页 → 信号检测 → 按空格 → 等待倒数后画 12 秒 → 复制检测摘要。多轮对比请标明每轮只改了什么。
+      render: text

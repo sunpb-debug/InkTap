@@ -1,0 +1,37 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480">
+<title>InkTap · 点墨 — 整块触控板，映射到屏幕上的一个小框</title>
+<defs>
+ <linearGradient id="paper" x2="1" y2=".6"><stop stop-color="#ebe8ff"/><stop offset=".52" stop-color="#fff6f2"/><stop offset="1" stop-color="#ffdbca"/></linearGradient>
+ <linearGradient id="pad" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dad9eb"/></linearGradient>
+ <linearGradient id="mark"><stop stop-color="#6a46e7"/><stop offset="1" stop-color="#ec6478"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.8" fill="#bfb9ee"/></pattern>
+ <g id="tip" transform="rotate(-47)"><path d="M0 0L23 -11H149Q159 -11 159 0T149 11H23Z" fill="white" stroke="#33294e" stroke-width="3" stroke-linejoin="round"/><path d="M0 0L14 -6V6Z" fill="#33294e"/><path d="M26 -6H145" stroke="#ece9fc" stroke-width="5" stroke-linecap="round"/></g>
+</defs>
+<rect width="1200" height="480" rx="32" fill="url(#paper)"/>
+<g font-family="Helvetica Neue,Arial,PingFang SC,sans-serif" fill="#261f48">
+<text x="70" y="94" font-size="20" fill="#6553bb" font-weight="bold" letter-spacing="3">macOS  /  EXPERIMENT  0.6</text>
+<text x="65" y="209" font-size="102" font-weight="bold" letter-spacing="-5">InkTap</text>
+<text x="390" y="205" font-size="48" font-weight="bold">点墨</text>
+<path d="M74 238Q205 214 334 236" stroke="url(#mark)" stroke-width="8" stroke-linecap="round" fill="none"/>
+<text x="70" y="309" font-size="32" font-weight="bold">框一块地方，落一笔。</text>
+<text x="70" y="362" font-size="23" fill="#594f74">把整块触控板映射到屏幕选区</text>
+<text x="70" y="411" font-size="19" fill="#776592" letter-spacing="1">Apple Pencil  ×  MacBook Trackpad</text>
+</g>
+<rect x="611" y="63" width="516" height="309" rx="26" fill="#733f7d" opacity=".12"/>
+<rect x="611" y="48" width="516" height="309" rx="26" fill="#fff" stroke="#fff" stroke-width="5"/>
+<path d="M613 98H1125" stroke="#ede9f8" stroke-width="2"/>
+<circle cx="644" cy="74" r="7" fill="#ff7872"/><circle cx="668" cy="74" r="7" fill="#ffc363"/><circle cx="692" cy="74" r="7" fill="#6aced0"/>
+<path d="M654 144H771 M654 177H746 M654 210H755 M654 243H729" stroke="#ddd8ec" stroke-width="12" stroke-linecap="round"/>
+<rect x="802" y="133" width="270" height="164" rx="9" fill="#f5f3ff"/>
+<rect x="802" y="133" width="270" height="164" rx="9" fill="url(#grid)" stroke="#674bda" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M867 259L984 188M949 190L984 188L969 218" fill="none" stroke="#f35666" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="867" cy="259" r="13" fill="none" stroke="#fa687c" stroke-width="3"/>
+<g transform="translate(988 184) rotate(-47)" stroke="#362f52" stroke-width="3" stroke-linejoin="round">
+<path d="M0 0L19 -10H101Q110 -10 110 0T101 10H19Z" fill="#ffca58"/><path d="M0 0L19 -10V10Z" fill="#ffe2bb"/><path d="M88 -10H102Q110 -10 110 0T102 10H88Z" fill="#fb8287"/><path d="M80 -10V10"/></g>
+<path d="M599 312L802 133L1072 133L813 312Z" fill="#9279fc" opacity=".09"/>
+<path d="M599 312L802 133M813 312L1072 133M813 442L1072 297" fill="none" stroke="#9582ed" stroke-width="2.5" stroke-dasharray="6 7"/>
+<rect x="599" y="319" width="214" height="130" rx="17" fill="#bab4da"/>
+<rect x="599" y="312" width="214" height="130" rx="17" fill="url(#pad)" stroke="#aca7cb" stroke-width="2"/>
+<circle cx="651" cy="412" r="20" fill="#f3576a" opacity=".2"/><circle cx="651" cy="412" r="8" fill="#f3576a"/>
+<g transform="translate(651 412)"><use xlink:href="#tip"/></g>
+</svg>
